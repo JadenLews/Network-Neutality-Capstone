@@ -1,0 +1,12 @@
+/ns-3.46/cmake-cache/src/
+ns-3.46/cmake-cache/src/
+ns-3.46/cmake-cache/src
+# Ignore all pcap files inside ns-3.46 (any depth)
+ns-3.46/**/*.pcap
+# ns-3 generated output
+ns-3.46/**/*.pcap
+ns-3.46/**/*.tr
+ns-3.46/**/*.log
+ns-3.46/build/
+ns-3.46/cmake-cache/
+ns-3.46/.lock-ns3*
